@@ -1,0 +1,23 @@
+.component-wrapper .staff-form{
+    display: flex;
+    flex-direction: column;
+}
+
+.component-wrapper .staff-form .my-input {
+    margin-bottom: 20px;
+    border: 0.5px solid gray;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 12px;
+}
+
+.component-wrapper .form-title{
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: gray;
+}
+
+.component-wrapper .staff-form .my-button{
+    background-color: gray;
+    color: white;
+}
